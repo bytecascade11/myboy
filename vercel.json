@@ -1,0 +1,13 @@
+{
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/hugo"
+    }
+  ],
+  "functions": {
+    "hugo": {
+      "version": "0.136.5"
+    }
+  }
+}
